@@ -4,7 +4,7 @@ this is my first python programs in this i have created 3 python program  from l
 first program ( it is a normal quiz about basic math )
 second program ( program of addition and subtraction)
 third program ( being a ci and si calculator )
-foury program (web development with data frame and using streamlit and pandas)
+fourth program (web development with data frame and using streamlit and pandas)
 ## How to access -
 You can access by clicking on the link below -
 first program - https://pyterm.hackclub.com/rayaanguy/pytho
@@ -14,10 +14,11 @@ second program - https://pyterm.hackclub.com/rayaanguy/pytho?file=app1.py
 third program - https://pyterm.hackclub.com/rayaanguy/pytho?file=app2.py
 
 fourth program -
-## which libary used-
+## which library used-
 python3
 streamlit
 pandas
 ## any notes-
 
+wait 10 second after clicking link the program would start
 
