@@ -6,10 +6,10 @@ second program ( program of addition and subtraction)
 third program ( being a ci and si calculator )
 foury program (web development with data frame and using streamlit and pandas)
 ## How to access -
-
-you can download the file and run in a code editor or you just wanna
-
-see what it does just click to see the video in the google d( )
+You can access by clicking on the link below -
+first program - https://pyterm.hackclub.com/rayaanguy/pytho
+second program - https://pyterm.hackclub.com/rayaanguy/pytho?file=app2.py
+third program
 
 ## which libary used-
 python3
