@@ -1,5 +1,5 @@
 a=int(input("enter a number:"))
-b=int(input("enter another number:"))
+b=int(input("enter another number:")) 
 sum=a+b
 product=a*b
 subtraction=a-b
