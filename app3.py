@@ -1,14 +1,21 @@
 import streamlit as st
-from streamlit_timeline import st_timeline
 
 st.title("Gen-z history")
-st.write("welcome to The history of Generation-Z a generation with the digital native of Mobile ")
+st.write("Welcome to the history of Generation-Z, a generation born as digital natives.")
 
 timeline_data = [
-    {"date": "1995-01-01", "title": "Generation-Z born"},
-    {"date": "2007-01-01", "title": "Smartphone introduced"},
-    {"date": "2010-01-01", "title": "Social media becomes popular"},
+    ("1995", "Generation-Z born"),
+    ("2007", "Smartphone introduced"),
+    ("2010", "Social media becomes popular"),
+    ("2015", "rise of streaming platforms"),
+    ("2019", "Global climate strikes"),
+    ("2020", "Pandemic outbreak"),
+    ("2021", "Rise of remote work and online working"),
+    ("2022", "focusing on mental health and well-being"),
+    
+
 ]
 
-st_timeline(timeline_data)
+for date, title in timeline_data:
+    st.markdown(f"**{date}** - {title}")
 

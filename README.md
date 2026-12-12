@@ -6,7 +6,7 @@ first program ( it is a test to check are you a gen-z at the end get a certifica
 second program ( program of addition and subtraction)
 third program ( being a ci and si calculator )
 
-fourth program (web development with data frame and using streamlit and pandas)
+fourth program (web development with data frame and created a genz timeline)
 ## How to access -
 You can access by clicking on the link below -
 first program - https://pyterm.hackclub.com/rayaanguy/pytho
