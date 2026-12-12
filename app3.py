@@ -1,14 +1,14 @@
 import streamlit as st
-import pandas as pd 
+from streamlit_timeline import st_timeline
 
-st.title("my web app ")
-st.write("welcome to my web app currently learning about data frames ")
-df=pd.DataFrame({
-    'table':[1,2,3,4]
-    ,'second column': [10, 20, 30, 40]
-})
-st.write(df)
-count=0
-if st.button('click me'):
-    count+=1
-    print(f"the button has been clicked {count} times")
+st.title("Gen-z history")
+st.write("welcome to The history of Generation-Z a generation with the digital native of Mobile ")
+
+timeline_data = [
+    {"date": "1995-01-01", "title": "Generation-Z born"},
+    {"date": "2007-01-01", "title": "Smartphone introduced"},
+    {"date": "2010-01-01", "title": "Social media becomes popular"},
+]
+
+st_timeline(timeline_data)
+

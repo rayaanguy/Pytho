@@ -1,4 +1,5 @@
 print("welcome to compound interest calculator")
+
 p=int(input("enter the principal amount:"))
 r=float(input("enter the rate of interest:"))
 t=int(input("enter the time in years:"))
