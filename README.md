@@ -3,8 +3,10 @@
 this is my first python programs in this i have created 3 python program  from leveling (easy to tough )
 first program ( it is a test to check are you a gen-z at the end get a certificate)
 
-second program ( program of addition and subtraction)
-third program ( being a ci and si calculator )
+second program(it is a information box about gen-z style and their culture)
+
+third program(it is a vibe check or a aura check that ask question gives your total score )
+
 
 fourth program (web development with data frame and created a genz timeline)
 ## How to access -
