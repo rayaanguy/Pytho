@@ -12,15 +12,14 @@ fourth program (web development with data frame and created a genz timeline)
 file name - app3.py
 
 ## How to access -
-you can access my program by clicking on the link below (tbw)
+you can access my program by clicking on the link below (https://rayaanguy.github.io/Pytho/)
 
 ## which library used-
 python3 and streamlit for the program 
 html,css and js for the demo site
 Hosting -
 for python used pyterm 
-and for the html(tbw)
- 
+and for the html GitHub pages 
 ## any notes-
 
 wait 10 second after clicking link the program would start
