@@ -1,6 +1,8 @@
 print("welcome to the gen-z aura check ")
+
 n=input("enter your name: ")
 score = 0
+
 print("first question do you put alarm before sleep? for yes or no")
 a=input("enter your answer:")
 

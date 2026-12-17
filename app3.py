@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.set_page_config(page_title="Gen-z history", page_icon="📜", layout="wide")
+st.set_page_config(page_title=" The Gen-z history", page_icon="📜", layout="wide")
 
 st.markdown(
     """

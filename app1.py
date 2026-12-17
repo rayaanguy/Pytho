@@ -1,4 +1,4 @@
-print("Welcome to the gen-z life style and culture")
+print("Welcome to the gen-z life style and culture quiz!")
 name=input("Please enter your name: ")
 score = 0
 a=(input("do you wanna know about gen-z style and culture? yes or no :"))
@@ -11,7 +11,6 @@ if a=="yes":
         print("gen-z likes music that is energetic and has a strong beat.")
     else:
         print("Okay, maybe next time! if you want to know just restart the program and type yes")
-
 else:
     print("Okay, maybe next time! if you want to know just restart the program and type yes")
 c=(input("do you wanna know about gen-z movies? yes or no: "))
