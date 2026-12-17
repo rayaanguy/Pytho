@@ -33,9 +33,10 @@ second program -
 <img width="1570" height="720" alt="2440" src="https://github.com/user-attachments/assets/2dfb605e-f75a-48cf-b671-069a21902fef" />
 
 third program -
-<img width="720" height="1570" alt="2442" src="https://github.com/user-attachments/assets/76521553-2b11-49eb-bd6d-9cf6e60bfbef" />
-fourth program -
 <img width="1570" height="720" alt="2441" src="https://github.com/user-attachments/assets/da0d269b-ebd1-4ac3-8617-09654cb01ba0" />
+
+Fourth program -
+<img width="720" height="1570" alt="2442" src="https://github.com/user-attachments/assets/76521553-2b11-49eb-bd6d-9cf6e60bfbef" />
 
 
 
