@@ -19,5 +19,6 @@ if c=="yes":
     print("gen-z likes movies that are entertaining and have a good storyline.")
 else:
     print("Okay, maybe next time! if you want to know just restart the program and type yes")
+  jj
     
 print("Your score is:", score, "/3 and", name, "have learned about gen-z lifestyle and culture ")
